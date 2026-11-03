@@ -81,11 +81,11 @@ Ra(indR)  = -(400.*(FL.*abs(RGB_(1,indR))./100).^0.42)./(27.13+(FL.*abs(RGB_(1,i
 Ra(~indR) = (400.*(FL.*RGB_(1,~indR)./100).^0.42)./(27.13+(FL.*RGB_(1,~indR)./100).^0.42)+0.1;
 
 indG = RGB_(2,:)<0;
-Ga(indG)  = -(400.*(FL.*abs(RGB_(1,indG))./100).^0.42)./(27.13+(FL.*abs(RGB_(1,indG))./100).^0.42)+0.1;
+Ga(indG)  = -(400.*(FL.*abs(RGB_(2,indG))./100).^0.42)./(27.13+(FL.*abs(RGB_(2,indG))./100).^0.42)+0.1;
 Ga(~indG) = (400.*(FL.*RGB_(2,~indG)./100).^0.42)./(27.13+(FL.*RGB_(2,~indG)./100).^0.42)+0.1;
 
 indB = RGB_(3,:)<0;
-Ba(indB)  = -(400.*(FL.*abs(RGB_(1,indB))./100).^0.42)./(27.13+(FL.*abs(RGB_(1,indB))./100).^0.42)+0.1;
+Ba(indB)  = -(400.*(FL.*abs(RGB_(3,indB))./100).^0.42)./(27.13+(FL.*abs(RGB_(3,indB))./100).^0.42)+0.1;
 Ba(~indB) = (400.*(FL.*RGB_(3,~indB)./100).^0.42)./(27.13+(FL.*RGB_(3,~indB)./100).^0.42)+0.1;
 
 % convert whitepoint to Hunt-Pointer-Estevez space 
@@ -97,11 +97,11 @@ Rw(indR)  = -(400.*(FL.*abs(RGBw_(1,indR))./100).^0.42)./(27.13+(FL.*abs(RGBw_(1
 Rw(~indR) = (400.*(FL.*RGBw_(1,~indR)./100).^0.42)./(27.13+(FL.*RGBw_(1,~indR)./100).^0.42)+0.1;
 
 indG = RGBw_(2,:)<0;
-Gw(indG)  = -(400.*(FL.*abs(RGBw_(1,indG))./100).^0.42)./(27.13+(FL.*abs(RGBw_(1,indG))./100).^0.42)+0.1;
+Gw(indG)  = -(400.*(FL.*abs(RGBw_(2,indG))./100).^0.42)./(27.13+(FL.*abs(RGBw_(2,indG))./100).^0.42)+0.1;
 Gw(~indG) = (400.*(FL.*RGBw_(2,~indG)./100).^0.42)./(27.13+(FL.*RGBw_(2,~indG)./100).^0.42)+0.1;
 
 indB = RGBw_(3,:)<0;
-Bw(indB)  = -(400.*(FL.*abs(RGBw_(1,indB))./100).^0.42)./(27.13+(FL.*abs(RGBw_(1,indB))./100).^0.42)+0.1;
+Bw(indB)  = -(400.*(FL.*abs(RGBw_(3,indB))./100).^0.42)./(27.13+(FL.*abs(RGBw_(3,indB))./100).^0.42)+0.1;
 Bw(~indB) = (400.*(FL.*RGBw_(3,~indB)./100).^0.42)./(27.13+(FL.*RGBw_(3,~indB)./100).^0.42)+0.1;
 
 % temporary cartesian representation
